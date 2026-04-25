@@ -1,0 +1,273 @@
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablets (até 768px) */
+@media (max-width: 768px) {
+    .secao {
+        width: 90%;
+        max-width: 600px;
+        margin: 15px auto;
+        padding: 0 15px;
+    }
+
+    .imagem-logotipo {
+        width: 150px;
+    }
+
+    .imagem-banner {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    h1 {
+        font-size: 24px;
+        padding-top: 20px;
+        margin-top: 20px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    .secao-destaque h3 {
+        font-size: 20px;
+    }
+
+    .secao-destaque h4 {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+
+    .secao-destaque p {
+        width: 90%;
+        max-width: 500px;
+        line-height: 26px;
+        font-size: 14px;
+    }
+
+    .secao-destaque img {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .contato-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contato-item {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    #contato h3 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+}
+
+/* Celulares (até 480px) */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .secao {
+        width: 95%;
+        margin: 10px auto;
+        padding: 10px;
+    }
+
+    .imagem-logotipo {
+        width: 120px;
+    }
+
+    .imagem-banner {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 20px;
+        padding-top: 15px;
+        margin-top: 15px;
+        margin-bottom: 5px;
+    }
+
+    h2 {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    h4 {
+        font-size: 16px;
+    }
+
+    .secao-destaque {
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .secao-destaque h3 {
+        font-size: 18px;
+    }
+
+    .secao-destaque h4 {
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    .secao-destaque p {
+        width: 95%;
+        max-width: 100%;
+        line-height: 24px;
+        font-size: 13px;
+        margin: 10px auto;
+    }
+
+    .secao-destaque img {
+        width: 95%;
+        max-width: 100%;
+    }
+
+    #contato {
+        padding: 20px 10px;
+        border-radius: 10px;
+    }
+
+    #contato h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .contato-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .contato-item {
+        width: 95%;
+        max-width: 100%;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .contato-item h4 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+
+    .contato-item p {
+        font-size: 13px;
+        margin: 6px 0;
+    }
+
+    a {
+        margin: 0 5px;
+        font-size: 12px;
+        display: inline-block;
+        padding: 5px;
+    }
+
+    span {
+        font-weight: bold;
+        display: block;
+        margin-top: 3px;
+    }
+}
+
+/* Celulares pequenos (até 360px) */
+@media (max-width: 360px) {
+    .secao {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0;
+    }
+
+    .imagem-logotipo {
+        width: 100px;
+    }
+
+    h1 {
+        font-size: 18px;
+    }
+
+    h2 {
+        font-size: 13px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    h4 {
+        font-size: 14px;
+    }
+
+    p {
+        font-size: 12px;
+    }
+
+    .contato-item {
+        padding: 15px;
+        margin-bottom: 10px;
+    }
+
+    a {
+        margin: 0 3px;
+        font-size: 11px;
+    }
+}
+
+/* ========== ORIENTAÇÃO LANDSCAPE ========== */
+@media (max-height: 500px) and (orientation: landscape) {
+    .imagem-banner,
+    .secao-destaque img {
+        max-height: 250px;
+        width: auto;
+    }
+
+    h1, h2, h3, h4 {
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    .secao {
+        margin: 10px auto;
+    }
+}
+
+/* ========== DESKTOP OTIMIZADO ========== */
+@media (min-width: 1200px) {
+    .secao {
+        width: 800px;
+    }
+
+    .imagem-banner {
+        width: 800px;
+    }
+
+    .secao-destaque p {
+        width: 600px;
+    }
+
+    .secao-destaque img {
+        width: 500px;
+    }
+
+    .contato-container {
+        gap: 30px;
+    }
+
+    .contato-item {
+        min-width: 250px;
+    }
+}
